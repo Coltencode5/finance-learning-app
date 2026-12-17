@@ -1,0 +1,193 @@
+{
+  "content_fingerprint": "99ce2fb1fa12145b467ce47791acb4c9463c714343c7d466e41a17c0ce28cbb6",
+  "content_fingerprint_scope": "sha256 over content/ and graph/ (.json, .md; LF-normalized)",
+  "counts": {
+    "assessment_items": 21,
+    "edges": 4568,
+    "globals": 322,
+    "lessons": 10,
+    "modules": 15,
+    "nodes": 629,
+    "paths": 1
+  },
+  "exporter_version": "1.0.0",
+  "files": [
+    {
+      "chars": 34717,
+      "path": "00_PROJECT_VISION_AND_RESEARCH_CONTEXT.md",
+      "sha256": "be7f7067d22140d12b75161c4b1a4ceb7455276f6b1f80866fecba7959fb90a2",
+      "words": 4709
+    },
+    {
+      "chars": 57348,
+      "path": "01_KNOWLEDGE_GRAPH_ARCHITECTURE.md",
+      "sha256": "9d2999745c359104e02dd2acb63af3196297af62223a577bb87e5dcb912a1279",
+      "words": 8087
+    },
+    {
+      "chars": 31728,
+      "path": "02_RESEARCH_QUESTIONS_AND_INVESTIGATION_FRAMEWORK.md",
+      "sha256": "8a9cbaab75d15edf29820d41c04b231bb75ca43e1499f1f1e8772a293e358539",
+      "words": 5021
+    },
+    {
+      "chars": 177714,
+      "path": "10_MODULE_private-equity.md",
+      "sha256": "607053a94b5674d9ebd1df8fa63c450ba7824b4b6d1cd65f90e4399b74ae148b",
+      "words": 25049
+    },
+    {
+      "chars": 168236,
+      "path": "11_MODULE_private-credit.md",
+      "sha256": "b6b4228c710b9e07c492c2e4947b2a9a4470e3cb0e6cec3045a8574d843627c3",
+      "words": 23709
+    },
+    {
+      "chars": 142914,
+      "path": "12_MODULE_investment-banking.md",
+      "sha256": "03277ff233bffb46cce3d4645e63f0032095643fe31e1e2701de4329d87e9682",
+      "words": 20014
+    },
+    {
+      "chars": 140290,
+      "path": "13_MODULE_hedge-funds.md",
+      "sha256": "1c2e0df47090cd11df072fe97ab455c8dc42088b3a4d74e9f08f7410bcb56ca7",
+      "words": 21065
+    },
+    {
+      "chars": 174937,
+      "path": "14_MODULE_asset-management.md",
+      "sha256": "fa3cbea8bf8d9678b26c79886654175f403bad4938f77e0d5b4a84d0864f48a2",
+      "words": 25690
+    },
+    {
+      "chars": 186704,
+      "path": "15_MODULE_wealth-management.md",
+      "sha256": "3c11c9832d718c752475ac7f2e36ab535c20e5a8579ac423da8566cb76328994",
+      "words": 27139
+    },
+    {
+      "chars": 316788,
+      "path": "16_MODULE_equity-research.md",
+      "sha256": "6995102e99c1e3ddf7ab16e3b2e8068f0231c1e9ccfff4c5c50bff4e098053cd",
+      "words": 49186
+    },
+    {
+      "chars": 171034,
+      "path": "17_MODULE_venture-capital.md",
+      "sha256": "fd9d1ca9f2701ed39345494588d8aa549aec7c38b88e54704f4bc74f0dc55e4f",
+      "words": 25473
+    },
+    {
+      "chars": 173837,
+      "path": "18_MODULE_real-estate.md",
+      "sha256": "159acd83c32a65747bf71e6b5e9bfe48d08973ecc8e7432ad8508623458fdb76",
+      "words": 25451
+    },
+    {
+      "chars": 242864,
+      "path": "19_MODULE_macro-economics.md",
+      "sha256": "0177bb6a31b62c3d304e1cc561bac5c1cd83b69ef5b9fb1162d80222262dc12f",
+      "words": 37018
+    },
+    {
+      "chars": 189842,
+      "path": "20_MODULE_fixed-income.md",
+      "sha256": "f95db1aa88c172cb9fca05b2877febbde260350eeef33fa82cbb291256aa2265",
+      "words": 28700
+    },
+    {
+      "chars": 58505,
+      "path": "21_MODULE_sector-financials.md",
+      "sha256": "8cbaef8413759133aa5ffcf2fa392934760e3fbe25c77ec9929031bf5c00a3b1",
+      "words": 8969
+    },
+    {
+      "chars": 83303,
+      "path": "22_MODULE_sector-information-technology.md",
+      "sha256": "26f5cd7828696048ff7a86e626dfe1506e2e0ebd97996c551b27e9c384abadbc",
+      "words": 12049
+    },
+    {
+      "chars": 100815,
+      "path": "23_MODULE_sector-energy.md",
+      "sha256": "2abb2d104be159c421115d3a1915f0f0425b561bf93ed50aa1878e5e69013681",
+      "words": 15077
+    },
+    {
+      "chars": 110133,
+      "path": "24_MODULE_sector-consumer-discretionary.md",
+      "sha256": "ad3ad4d136a274e5ac1f127e51ff291e75b3eed7c386d873cc07aa89f6d756b3",
+      "words": 15771
+    },
+    {
+      "chars": 192597,
+      "path": "30_GLOSSARY_SHARED_CONCEPTS.md",
+      "sha256": "0c609468224713139c7fc491ce22f14ceb04e67776582b70ca063b753977733d",
+      "words": 27909
+    },
+    {
+      "chars": 188780,
+      "path": "31_PERSPECTIVE_01_DOMAIN_HIERARCHY.md",
+      "sha256": "e1ff0f1b83d2937aa26f36b75385af3f48b43d4d2260318e5e7d43197bf1bb3e",
+      "words": 27371
+    },
+    {
+      "chars": 75149,
+      "path": "32_PERSPECTIVE_02_CONCEPTUAL_DEPENDENCIES.md",
+      "sha256": "732d463f575089b12619f2870c47bc6907270d547cb68a47593548a000d0a080",
+      "words": 10578
+    },
+    {
+      "chars": 114930,
+      "path": "33_PERSPECTIVE_CROSS_DOMAIN_CONNECTIONS.md",
+      "sha256": "891f9f5eed02d872f53ef735119190d4f8be51c4821251e5c86549b18e566d6e",
+      "words": 17915
+    },
+    {
+      "chars": 271769,
+      "path": "34_PERSPECTIVE_03_09_CAUSAL_AND_TRANSMISSION.md",
+      "sha256": "0d74c15bb91ca7d72a9306df80398b446b40b953c20ad739dadde3d5c9584fe8",
+      "words": 41634
+    },
+    {
+      "chars": 277894,
+      "path": "35_PERSPECTIVE_04_05_MECHANISMS_AND_MATHEMATICS.md",
+      "sha256": "1bacd7e50bc8dd2a3c211348f72ce669d7fefe3e36d866f7523175f18be1d2ad",
+      "words": 41705
+    },
+    {
+      "chars": 81591,
+      "path": "36_PERSPECTIVE_06_PROFESSIONAL_APPLICATIONS.md",
+      "sha256": "e4878bdc5353660be5ccc819f92b736bb39aafab18127a27ed0817197d7445c0",
+      "words": 12367
+    },
+    {
+      "chars": 12724,
+      "path": "37_PERSPECTIVE_07_LEARNING_PROGRESSION.md",
+      "sha256": "0cf7994b99125c3ea334413b5001f5a1d5c9132ad8ed2d7baf643c15b80646d6",
+      "words": 1954
+    },
+    {
+      "chars": 95753,
+      "path": "38_PERSPECTIVE_08_SOURCE_COVERAGE_AND_PROVENANCE.md",
+      "sha256": "401eaec7485e8faf0a1272fbba9e17c5caccded34536030b498c8be677bbacb7",
+      "words": 14002
+    },
+    {
+      "chars": 52772,
+      "path": "39_PERSPECTIVE_10_KNOWLEDGE_GAPS_REGISTER.md",
+      "sha256": "5871b1d1659083005b3c2447b1d0b11865ceade5ffaa62847f03b6cf19ae4b08",
+      "words": 7962
+    },
+    {
+      "chars": 74121,
+      "path": "40_FIXED_INCOME_PILOT_LESSONS_AND_ASSESSMENTS.md",
+      "sha256": "9ef95751a2de168ee23bcb10bbce36bb414b2b8deca9fab0bf56c35f8e4d1d62",
+      "words": 11934
+    }
+  ],
+  "local_raw_extraction_files_seen": 68,
+  "notebooklm_sources": 29,
+  "package": "finance-learning-app NotebookLM research export"
+}
