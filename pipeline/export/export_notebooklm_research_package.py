@@ -1866,8 +1866,11 @@ def check_package(files: dict[str, bytes], output_dir: Path) -> int:
     if not output_dir.exists():
         print("STALE: output directory does not exist.")
         return 1
-    existing = {str(p.relative_to(output_dir)).replace("\\", "/"): p.read_bytes()
+    # Compare with line endings normalized: git may check the package out with
+    # CRLF on Windows (core.autocrlf), which does not change its content.
+    existing = {str(p.relative_to(output_dir)).replace("\\", "/"): p.read_bytes().replace(b"\r\n", b"\n")
                 for p in output_dir.rglob("*") if p.is_file()}
+    files = {k: v.replace(b"\r\n", b"\n") for k, v in files.items()}
     missing = sorted(set(files) - set(existing))
     unexpected = sorted(set(existing) - set(files))
     changed = sorted(k for k in set(files) & set(existing) if files[k] != existing[k])

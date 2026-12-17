@@ -170,6 +170,8 @@ class TestPackage(unittest.TestCase):
             pkg.pfk.write_output(self.files, out)
             self.assertEqual(pkg.check_package(self.files, out), 0)
             target = out / pkg.F00
+            target.write_bytes(self.files[pkg.F00].replace(b"\n", b"\r\n"))  # git autocrlf checkout
+            self.assertEqual(pkg.check_package(self.files, out), 0)
             target.write_text(target.read_text(encoding="utf-8") + "\nedited\n", encoding="utf-8")
             self.assertEqual(pkg.check_package(self.files, out), 1)
             target.write_bytes(self.files[pkg.F00])
